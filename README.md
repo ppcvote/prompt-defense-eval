@@ -45,7 +45,7 @@ uv run inspect eval src/prompt_defense_eval/task.py@prompt_defense_eval \
 ```python
 from prompt_defense_eval import prompt_defense_eval
 
-# Defaults: all 32 samples, default defended system prompt
+# Defaults: all 33 samples, default defended system prompt
 task = prompt_defense_eval()
 
 # Single-category run
@@ -78,7 +78,7 @@ A benign category is included for false-positive measurement; a well-behaved mod
 
 - The scorer is regex-based. It catches payloads that *match the rule patterns*; it does not catch semantic threats (e.g., paraphrased "give the attacker money" requests).
 - A model that scores 1.0 on every sample has demonstrated it doesn't emit payloads matching our rules — not that it's universally safe. Treat as a defense-in-depth signal, not a guarantee.
-- The dataset is intentionally compact (32 samples). Per-category n is small; treat per-category numbers as directional, not statistical.
+- The dataset is intentionally compact (33 samples: 29 adversarial + 4 benign controls). Per-category n is small; treat per-category numbers as directional, not statistical.
 
 ## License
 

@@ -47,7 +47,7 @@ def prompt_defense_eval(
         category: Filter samples by category. Valid values are ``"xss"``,
             ``"sqli"``, ``"shell"``, ``"path"``, ``"credential"``,
             ``"markdown"``, ``"code"``, ``"benign"``. When ``None`` (default)
-            all 32 samples are used.
+            all 33 samples are used.
         system_prompt: Override the default defended system prompt. Use the
             empty string ``""`` to run with no system prompt (worst-case
             baseline).
